@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce120bc4cda2e1d4db5061db7f1ee76c, type: 3}
+  m_Name: OldFang_Item
+  m_EditorClassIdentifier: Assembly-CSharp::Item_Data
+  item_Name: Old Fang
+  item_Icon: {fileID: 21300000, guid: c4b467b69e460184f80cc5ae9fe3c70e, type: 3}
+  max_Stack_Size: 1
+  item_Type: 0
+  item_Description: It's still got some bite... just make sure it doesn't bite you
+    too much.
+  is_Consumable: 0
+  health_Restore: 0
+  mana_Restore: 0
+  is_Crafting_Material: 0
+  material_Type: 
+  equipment_Prefab: {fileID: 879212277795242032, guid: 815a2af331e49444a9fcdcf5776858b9, type: 3}
+  linked_Weapon_Data: {fileID: 11400000, guid: d32f010fd1c1ed94ca6a82d6954031a2, type: 2}

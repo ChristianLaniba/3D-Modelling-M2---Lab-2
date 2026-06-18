@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce120bc4cda2e1d4db5061db7f1ee76c, type: 3}
+  m_Name: HatchlingStaff_Item
+  m_EditorClassIdentifier: Assembly-CSharp::Item_Data
+  item_Name: Hatchling Staff
+  item_Icon: {fileID: 21300000, guid: d8699cf9d45a981428da35e3db8feaa5, type: 3}
+  max_Stack_Size: 1
+  item_Type: 0
+  item_Description: Summons tiny "terrors" with attachment issues.
+  is_Consumable: 0
+  health_Restore: 0
+  mana_Restore: 0
+  is_Crafting_Material: 0
+  material_Type: 
+  equipment_Prefab: {fileID: 8648431901668302969, guid: 6d81d6df20ceb3e498ad7d0de4ce1174, type: 3}
+  linked_Weapon_Data: {fileID: 11400000, guid: f12b5b3f900ccbd4c8413b153ee712cf, type: 2}

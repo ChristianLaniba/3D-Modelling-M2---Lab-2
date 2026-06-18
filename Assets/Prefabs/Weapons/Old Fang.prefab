@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &879212277795242032
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6644357368814434958}
+  - component: {fileID: 5222684275295178450}
+  m_Layer: 0
+  m_Name: Old Fang
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6644357368814434958
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 879212277795242032}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3436103788076314441}
+  - {fileID: 5830137913996277119}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5222684275295178450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 879212277795242032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48c4e4841697511448f6fb6e931dd2cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Old_Fang
+  weapon_Name: Old Fang
+  weaponIcon: {fileID: 21300000, guid: c4b467b69e460184f80cc5ae9fe3c70e, type: 3}
+  base_Damage: 8
+  health_Cost: 5
+  heal_Amount: 8
+  attack_Speed: 0.7
+  attack_Range: 1.8
+  attack_Width: 1.5
+  attack_Height: 1.5
+  swingSound: {fileID: 8300000, guid: bc5df911670eb0441a786eee778dd9a8, type: 3}
+  hitSound: {fileID: 8300000, guid: ef36184b1cd21e548b74803e046d5efd, type: 3}
+  missSound: {fileID: 0}
+  healSound: {fileID: 0}
+  min_Damage_Multiplier: 0.9
+  max_Damage_Multiplier: 1.2
+  attack_Point: {fileID: 3436103788076314441}
+  enemy_Layers:
+    serializedVersion: 2
+    m_Bits: 64
+  player_Health: {fileID: 0}
+  slash_Effect: {fileID: 0}
+  hit_Effect: {fileID: 0}
+--- !u!1 &2143968166573065228
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3436103788076314441}
+  m_Layer: 0
+  m_Name: Leech Attack Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3436103788076314441
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143968166573065228}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 1.2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6644357368814434958}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6296726029661999764
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6644357368814434958}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.2913284
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.0020611
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.59622955
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8747997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.07776362
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.20161207
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.43362516
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -18.114
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -17.468
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -49.928
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+      propertyPath: m_Name
+      value: fang
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+--- !u!4 &5830137913996277119 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c76652f4d74594d42a04f4bd46dbfc1f, type: 3}
+  m_PrefabInstance: {fileID: 6296726029661999764}
+  m_PrefabAsset: {fileID: 0}

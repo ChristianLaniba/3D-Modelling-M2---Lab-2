@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 223639a42b3c72045b093d8215227b61, type: 3}
+  m_Name: WoodenSword_WeaponData
+  m_EditorClassIdentifier: Assembly-CSharp::Weapon_Data
+  weapon_Name: Wooden Sword
+  weapon_Icon: {fileID: 21300000, guid: 35f34bd46ed63b7459f76c58a70e333e, type: 3}
+  weapon_Class: 0
+  attack_Speed: 0.5
+  base_Damage: 5
+  empowered_Damage_Multiplier: 1.5
+  min_Damage_Multiplier: 0.9
+  max_Damage_Multiplier: 1.2
+  attack_Range: 2.5
+  attack_Width: 1.5
+  attack_Height: 1.5
+  shield_On_Parry: 25
+  slash_Effect: {fileID: 0}
+  projectile_Prefab: {fileID: 0}
+  projectile_Speed: 25
+  max_Enhanced_Ammo: 10
+  ammo_Pickup_Amount: 3
+  chance_To_Not_Consume_Ammo: 0
+  normal_Mana_Cost: 5
+  empowered_Mana_Cost: 10
+  mana_Regen_Buff: 0
+  normal_Projectile_Prefab: {fileID: 0}
+  normal_Projectile_Speed: 25
+  normal_Cast_Effect: {fileID: 0}
+  normal_Cast_Sound: {fileID: 0}
+  empowered_Attack_Type: 0
+  empowered_Projectile_Prefab: {fileID: 0}
+  empowered_Projectile_Speed: 40
+  empowered_Cast_Effect: {fileID: 0}
+  empowered_Cast_Sound: {fileID: 0}
+  chain_Jumps: 1
+  explosion_Radius: 3
+  shield_Duration: 5
+  arcane_Barrage_Count: 5
+  homing_Strength: 0.5
+  slow_Duration: 2
+  slow_Amount: 0.5
+  life_Steal_Percent: 0.2
+  minion_Prefab: {fileID: 0}
+  summon_Mana_Cost: 10
+  minion_Damage: 4
+  minion_Attack_Speed: 0.8
+  minion_Move_Speed: 8
+  minion_Follow_Range: 15
+  minion_Attack_Range: 1.5
+  minion_Max_Attacks_Before_Weaken: 25
+  minion_Idle_Sounds: []
+  minion_Idle_Sound_Interval: 10
+  health_Cost: 5
+  heal_Amount: 8
+  leech_Attack_Range: 1.8
+  leech_Attack_Width: 1.5
+  leech_Attack_Height: 1.5
+  blood_Effect: {fileID: 0}
+  attack_Sound: {fileID: 8300000, guid: bc5df911670eb0441a786eee778dd9a8, type: 3}
+  hit_Sound: {fileID: 8300000, guid: 95320f0c74523cf46a0d42528929752b, type: 3}
+  empowered_Attack_Sound: {fileID: 0}
+  miss_Sound: {fileID: 0}
+  swing_Sound: {fileID: 0}
+  alternate_Attack_Sound: {fileID: 0}
+  alternate_Attack_Hit_Sound: {fileID: 0}
+  enhanced_Attack_Sound: {fileID: 0}
+  projectile_Hit_Sound: {fileID: 0}
+  ammo_Pickup_Sound: {fileID: 0}
+  summon_Spawn_Sound: {fileID: 0}
+  summon_Recall_Sound: {fileID: 0}
+  minion_Taken_Sound: {fileID: 0}
+  empowered_Attack_Sound_Mage: {fileID: 0}
